@@ -25,6 +25,7 @@ const SITE = {
     ring: "https://payhip.com/b/YgHM8",
     disney: "https://payhip.com/b/3F0AZ",
     lego: "https://payhip.com/b/Bahq8",
+    caseCrackerBundle: "https://payhip.com/b/4yJbn",
     investorRoom: "https://payhip.com/b/XMp3I",
     doorbuster: "https://payhip.com/b/LvAlV",
     owlCreek: "https://payhip.com/b/7aRB5",

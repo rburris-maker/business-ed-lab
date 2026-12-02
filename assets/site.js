@@ -28,7 +28,8 @@ const SITE = {
     investorRoom: "https://payhip.com/b/XMp3I",
     doorbuster: "https://payhip.com/b/LvAlV",
     owlCreek: "https://payhip.com/b/7aRB5",
-    legalHealthCheck: "https://payhip.com/b/GtkYR"
+    legalHealthCheck: "https://payhip.com/b/GtkYR",
+    bellRingers: "https://payhip.com/b/CdNlX"
   },
 
   // Optional: your Teachers Pay Teachers store. Leave "" to hide it.
@@ -74,7 +75,7 @@ function footer(){
     <div><a class="brand" href="/" style="color:#fff">${LOGO}<span>Business Ed <b>Lab</b></span></a>
       <p style="margin-top:12px">Classroom-tested business resources for CTE, dual-credit and intro college teachers.</p>
       ${s?`<div class="socials">${s}</div>`:''}</div>
-    <div><h4>Shop</h4><ul><li><a href="/store">All resources</a></li><li><a href="/case-cracker">Case Cracker series</a></li><li><a href="/store?type=simulation">Simulations &amp; games</a></li><li><a href="/store?type=project">Semester projects</a></li><li><a href="/free">Free resource</a></li>${SITE.tpt?`<li><a href="${SITE.tpt}" target="_blank" rel="noopener">Teachers Pay Teachers</a></li>`:''}</ul></div>
+    <div><h4>Shop</h4><ul><li><a href="/store">All resources</a></li><li><a href="/store?type=warmup">Daily bell ringers</a></li><li><a href="/case-cracker">Case Cracker series</a></li><li><a href="/store?type=simulation">Simulations &amp; games</a></li><li><a href="/store?type=project">Semester projects</a></li><li><a href="/free">Free resource</a></li>${SITE.tpt?`<li><a href="${SITE.tpt}" target="_blank" rel="noopener">Teachers Pay Teachers</a></li>`:''}</ul></div>
     <div><h4>Info</h4><ul><li><a href="/about">About</a></li><li><a href="/license">Terms of use</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li></ul></div>
   </div><div class="legal"><span>© ${new Date().getFullYear()} ${SITE.name}. All rights reserved.</span><span>Secure checkout and instant download through Payhip.</span></div></div>`;
 }

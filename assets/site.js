@@ -27,6 +27,7 @@ const SITE = {
     lego: "https://payhip.com/b/Bahq8",
     caseCrackerBundle: "https://payhip.com/b/4yJbn",
     investorRoom: "https://payhip.com/b/XMp3I",
+    launchRoom: "https://payhip.com/b/MKXwA",
     doorbuster: "https://payhip.com/b/LvAlV",
     owlCreek: "https://payhip.com/b/7aRB5",
     legalHealthCheck: "https://payhip.com/b/GtkYR",
